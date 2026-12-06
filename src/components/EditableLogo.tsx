@@ -50,7 +50,7 @@ export function EditableLogo({
         )}
       >
         {logo ? (
-          <img src={logo} alt="Clinic logo" className="h-full w-full object-cover" />
+          <img src={logo || "/images/file_00000000ebac82108ee68cc282edd648.png"} alt="Clinic logo" className="h-full w-full object-cover" />
         ) : (
           <>
             <span className={cn("font-display text-gold-300 italic", text)}>S</span>
