@@ -14,7 +14,7 @@ export const SURGEON = {
   brandLine: "Rhinoplasty by Dr Saeed",
 };
 
-export const WEBSITE_URL = "https://01a244bf-7457-7407-8d84-6165f6287337.arena.site/";
+export const WEBSITE_URL = "https://saeedyz.github.io/dream-nose-rhinoplasty-website/";
 
 export const CONTACT = {
   whatsappDisplay: "0333 686 6608",
