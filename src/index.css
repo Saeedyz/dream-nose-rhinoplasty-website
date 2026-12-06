@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  /* Dark forest green scale */
+  --color-forest-50: #eff5f0;
+  --color-forest-100: #dbe7de;
+  --color-forest-200: #b6cfc0;
+  --color-forest-300: #87af9b;
+  --color-forest-400: #578c74;
+  --color-forest-500: #35705a;
+  --color-forest-600: #215946;
+  --color-forest-700: #164636;
+  --color-forest-800: #0e3728;
+  --color-forest-850: #0a2d21;
+  --color-forest-900: #07241a;
+  --color-forest-950: #04170f;
+
+  /* Warm ivory */
+  --color-ivory: #faf8f1;
+  --color-ivory-deep: #f2eee1;
+
+  /* Champagne gold */
+  --color-gold-100: #f4edda;
+  --color-gold-200: #eadfc0;
+  --color-gold-300: #ddcb9e;
+  --color-gold-400: #d1b87e;
+  --color-gold-500: #c6a664;
+  --color-gold-600: #a8874a;
+  --color-gold-700: #826637;
+  --color-gold-800: #5c4827;
+
+  --shadow-luxe: 0 30px 60px -25px rgba(4, 23, 15, 0.45);
+  --shadow-card: 0 18px 45px -20px rgba(4, 23, 15, 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory font-sans text-forest-950 antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-gold-500);
+    color: var(--color-forest-950);
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-ivory-deep);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-forest-700);
+    border-radius: 999px;
+    border: 2px solid var(--color-ivory-deep);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold-600);
+  }
+}
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(34px);
+  filter: blur(8px);
+  transition:
+    opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 1s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform, filter;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+}
+
+/* ---------- Marquee ---------- */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+/* ---------- Gentle float for ornaments ---------- */
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+.animate-floaty {
+  animation: floaty 7s ease-in-out infinite;
+}
+
+/* ---------- WhatsApp pulse ring ---------- */
+@keyframes wa-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(198, 166, 100, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgba(198, 166, 100, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(198, 166, 100, 0);
+  }
+}
+.animate-wa-pulse {
+  animation: wa-pulse 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ---------- Nav link underline ---------- */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  height: 1px;
+  width: 100%;
+  background: var(--color-gold-400);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ---------- Gold gradient text ---------- */
+.text-gold-gradient {
+  background: linear-gradient(105deg, #ddcb9e 0%, #c6a664 45%, #9a7c44 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Diamond ornament ---------- */
+.diamond {
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  flex: none;
+}
+
+/* ---------- Film grain overlay ---------- */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+}
+
+/* ---------- Hairline helpers ---------- */
+.hairline-t {
+  border-top: 1px solid rgba(198, 166, 100, 0.22);
+}
+.hairline-b {
+  border-bottom: 1px solid rgba(198, 166, 100, 0.22);
+}
+
+/* ---------- Image duotone treatment ---------- */
+.img-treated {
+  filter: saturate(0.82) contrast(1.04) brightness(0.94);
+}
