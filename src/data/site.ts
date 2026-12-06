@@ -45,16 +45,16 @@ export const LOCATIONS: Location[] = [
   },
   {
     city: "Multan",
-    clinic: "[Clinic name — to be confirmed]",
-    address: "[Full street address to be added]",
-    timings: "[Consultation days & hours to be announced]",
+    clinic: "Clinic details confirmed when booking",
+    address: "Please contact us on WhatsApp for the current clinic address.",
+    timings: "By appointment — confirm availability on WhatsApp.",
     mapsUrl: null,
   },
   {
     city: "Swabi",
-    clinic: "[Clinic name — to be confirmed]",
-    address: "[Full street address to be added]",
-    timings: "[Consultation days & hours to be announced]",
+    clinic: "Clinic details confirmed when booking",
+    address: "Please contact us on WhatsApp for the current clinic address.",
+    timings: "By appointment — confirm availability on WhatsApp.",
     mapsUrl: null,
   },
 ];
