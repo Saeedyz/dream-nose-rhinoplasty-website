@@ -1,5 +1,7 @@
 import { ArrowDown, BadgeCheck, GraduationCap, MapPin, Sparkles, Stethoscope } from "lucide-react";
 import { ENT_SERVICES, LOCATIONS, SURGEON } from "../data/site";
+
+const ASSET_BASE = import.meta.env.BASE_URL;
 import { Link } from "../lib/router";
 import { Reveal } from "../components/Reveal";
 import {
@@ -20,7 +22,7 @@ export function Home() {
       <section className="relative flex min-h-[100svh] items-end overflow-hidden bg-forest-950">
         <div className="absolute inset-0">
           <img
-            src="/images/hero-theatre.jpg"
+            src={`${ASSET_BASE}images/hero-theatre.jpg`}
             alt=""
             className="img-treated h-full w-full object-cover opacity-70"
           />
@@ -254,7 +256,7 @@ export function Home() {
               >
                 <div className="relative aspect-[16/11] overflow-hidden">
                   <img
-                    src="/images/ent-still.jpg"
+                    src={`${ASSET_BASE}images/ent-still.jpg`}
                     alt="Precision ENT surgical instruments"
                     className="img-treated h-full w-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                   />
@@ -284,7 +286,7 @@ export function Home() {
               >
                 <div className="relative aspect-[16/11] overflow-hidden">
                   <img
-                    src="/images/dream-nose.jpg"
+                    src={`${ASSET_BASE}images/dream-nose.jpg`}
                     alt="Classical marble profile — Dream Nose rhinoplasty"
                     className="img-treated h-full w-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                   />
@@ -416,7 +418,7 @@ export function Home() {
               <div className="relative mx-auto max-w-md lg:max-w-none">
                 <div aria-hidden className="absolute -top-5 -right-5 h-full w-full rounded-[4px] border border-gold-500/30" />
                 <div className="relative overflow-hidden rounded-[4px]">
-                  <img src="/images/dream-nose.jpg" alt="Classical marble profile sculpture" className="img-treated aspect-[4/5] w-full object-cover" />
+                  <img src={`${ASSET_BASE}images/dream-nose.jpg`} alt="Classical marble profile sculpture" className="img-treated aspect-[4/5] w-full object-cover" />
                   <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest-950/70 via-transparent to-transparent" />
                   <div className="absolute bottom-6 left-6">
                     <p className="font-display text-xl text-ivory italic">Dream Nose</p>
@@ -432,7 +434,7 @@ export function Home() {
       {/* ---------------- CLINIC INTERLUDE ---------------- */}
       <section className="relative overflow-hidden">
         <div className="relative h-[62vh] min-h-[420px]">
-          <img src="/images/clinic.jpg" alt="Clinic consultation room" className="img-treated h-full w-full object-cover" />
+          <img src={`${ASSET_BASE}images/clinic.jpg`} alt="Clinic consultation room" className="img-treated h-full w-full object-cover" />
           <div
             aria-hidden
             className="absolute inset-0"
