@@ -31,7 +31,7 @@ function MapArt({ city }: { city: string }) {
             <MapPin className="h-5 w-5 text-gold-300" strokeWidth={1.5} />
           </span>
         </span>
-        <p className="mt-3 text-[10px] font-bold tracking-[0.3em] text-forest-100/60 uppercase">Map — to be added</p>
+        <p className="mt-3 text-[10px] font-bold tracking-[0.3em] text-forest-100/60 uppercase">Contact for directions</p>
       </div>
       <span className="absolute top-4 left-5 font-display text-lg text-ivory/85 italic">{city}</span>
     </div>
@@ -48,7 +48,7 @@ export function Locations() {
             Clinics in <span className="text-gold-gradient italic">Islamabad, Multan &amp; Swabi</span>
           </>
         }
-        lede="Consultations are held across three cities. Full clinic addresses, maps and schedules are being added — in the meantime, WhatsApp will confirm the exact location when you book."
+        lede="Consultations are held across three cities. Clinic venues and schedules vary. Please contact the team on WhatsApp to confirm the current address and appointment availability before travelling."
       />
 
       <section className="bg-ivory py-20 sm:py-28">
@@ -89,7 +89,7 @@ export function Locations() {
                         className="inline-flex cursor-default items-center justify-center gap-2.5 rounded-full border border-forest-950/15 px-6 py-3 text-[11px] font-bold tracking-[0.18em] text-forest-950/40 uppercase"
                       >
                         <Navigation className="h-4 w-4" strokeWidth={1.8} />
-                        Directions — link to be added
+                        Directions shared after booking
                       </span>
                     </div>
                   </div>
