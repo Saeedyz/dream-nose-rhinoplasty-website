@@ -49,8 +49,8 @@ export function EditableLogo({
           !logo && "hover:border-gold-400 hover:bg-forest-900",
         )}
       >
-        {logo ? (
-          <img src={logo || "/images/file_00000000ebac82108ee68cc282edd648.png"} alt="Clinic logo" className="h-full w-full object-cover" />
+        {logo || `${import.meta.env.BASE_URL}images/file_00000000ebac82108ee68cc282edd648.png` ? (
+          <img src={logo || `${import.meta.env.BASE_URL}images/file_00000000ebac82108ee68cc282edd648.png`} alt="Dream Nose clinic logo" className="h-full w-full object-contain p-1" />
         ) : (
           <>
             <span className={cn("font-display text-gold-300 italic", text)}>S</span>
