@@ -347,6 +347,7 @@ export function PortraitFrame({
   const inputRef = useRef<HTMLInputElement>(null);
   const KEY = "dream-nose-profile";
   const EVT = "dream-nose-assets-updated";
+  const fallbackPhoto = `${import.meta.env.BASE_URL}images/20260910_121622(1).png`;
 
   useEffect(() => {
     try {
@@ -430,10 +431,10 @@ export function PortraitFrame({
         }}
       />
 
-      {photo ? (
+      {photo || fallbackPhoto ? (
         <>
           <img
-            src={photo}
+            src={photo || fallbackPhoto}
             alt="Prof Dr Saeed Ullah"
             className="absolute inset-0 h-full w-full object-cover object-[center_15%]"
           />
