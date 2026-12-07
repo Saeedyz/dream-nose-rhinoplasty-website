@@ -579,6 +579,13 @@ export function SocialIcon({ label, className }: { label: string; className?: st
           <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
         </svg>
       );
+    case "WhatsApp Channel":
+      return (
+        <svg {...common}>
+          <path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z" />
+          <path d="M8.5 8.5c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.6 1 1.4 1.8 2.5 2.3.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-1.9.6-1.1-.2-2.5-.8-4-2.1-1.2-1.1-2-2.5-2.2-3.5-.2-.8.1-1.7.4-2.5Z" />
+        </svg>
+      );
     case "LinkedIn":
       return (
         <svg {...common}>
