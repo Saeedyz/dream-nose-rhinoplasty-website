@@ -59,12 +59,13 @@ export const LOCATIONS: Location[] = [
   },
 ];
 
-export const SOCIALS: { label: string; href: string | null; note: string }[] = [
-  { label: "Facebook", href: null, note: "Profile link to be added" },
-  { label: "Instagram", href: null, note: "Profile link to be added" },
-  { label: "YouTube", href: null, note: "Channel link to be added" },
-  { label: "TikTok", href: null, note: "Profile link to be added" },
-  { label: "LinkedIn", href: null, note: "Profile link to be added" },
+export const SOCIALS: { label: string; href: string; note: string }[] = [
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=100072746287977", note: "Facebook profile" },
+  { label: "Instagram", href: "https://www.instagram.com/saeedyz2020/", note: "Instagram profile" },
+  { label: "YouTube", href: "https://youtube.com/@saeedyz1", note: "YouTube channel" },
+  { label: "TikTok", href: "https://www.tiktok.com/@rhinoplastydrsaeedullah", note: "TikTok profile" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/prof-dr-saeed-ullah-b0b16811a", note: "LinkedIn profile" },
+  { label: "WhatsApp Channel", href: "https://whatsapp.com/channel/0029VaDeiUC7tkjA4tnqZ53s", note: "WhatsApp updates channel" },
 ];
 
 export const NAV = [
