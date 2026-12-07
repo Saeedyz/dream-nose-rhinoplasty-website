@@ -9,7 +9,7 @@ const QUALIFICATIONS = [
     abbr: "MBBS",
     title: "Bachelor of Medicine, Bachelor of Surgery",
     note: "The primary medical qualification — the foundation of clinical practice.",
-    detail: "[Awarding institution & year — to be added after verification]",
+    detail: "Khyber Medical College, Peshawar · 1992",
   },
   {
     icon: <BadgeCheck className="h-6 w-6" strokeWidth={1.4} />,
@@ -23,7 +23,7 @@ const QUALIFICATIONS = [
     abbr: "MHPE",
     title: "Master of Health Professions Education",
     note: "Advanced postgraduate qualification in medical education — curriculum, assessment and the training of future specialists.",
-    detail: "[Awarding institution & year — to be added after verification]",
+    detail: "Khyber Medical University · 2017",
   },
 ];
 
@@ -60,7 +60,7 @@ export function About() {
             Prof Dr <span className="text-gold-gradient italic">Saeed Ullah</span>
           </>
         }
-        lede="ENT, Head & Neck Surgeon · Rhinoplasty Specialist — MBBS, FCPS (ENT & Head and Neck Surgery), MHPE. Consulting in Islamabad, Multan and Swabi."
+        lede="Over 30 years of experience in ENT and Head & Neck Surgery, with specialist expertise in rhinoplasty. MBBS, FCPS (ENT & Head and Neck Surgery), MHPE. Consulting in Islamabad, Multan and Swabi."
       />
 
       {/* ---------- Biography ---------- */}
@@ -88,15 +88,10 @@ export function About() {
               <Reveal delay={180}>
                 <div className="mt-7 space-y-5 text-[15px] leading-relaxed text-forest-950/70 sm:text-base">
                   <p>
-                    Prof Dr Saeed Ullah is an ENT, Head and Neck Surgeon and Rhinoplasty Specialist practising in
-                    Pakistan. His practice combines comprehensive medical and surgical ENT care — for adults and
-                    children — with advanced head and neck surgery and a specialist rhinoplasty service.
+                    Prof Dr Saeed Ullah has over 30 years of experience in ENT and Head & Neck Surgery, with specialist expertise in rhinoplasty. Practising in Pakistan, his work combines comprehensive medical and surgical ENT care for adults and children with advanced head and neck surgery and a dedicated rhinoplasty service.
                   </p>
                   <p>
-                    He holds the Fellowship of the College of Physicians &amp; Surgeons Pakistan (FCPS) in ENT &amp;
-                    Head and Neck Surgery, alongside his MBBS. A Master of Health Professions Education (MHPE)
-                    reflects a parallel commitment: the structured teaching, training and assessment of postgraduate
-                    ENT trainees.
+                    He graduated from Khyber Medical College, Peshawar, in 1992 and completed FCPS in ENT &amp; Head and Neck Surgery through the College of Physicians &amp; Surgeons Pakistan in 2004. He later completed a Master of Health Professions Education (MHPE) at Khyber Medical University in 2017, reflecting his commitment to structured teaching, training and assessment of postgraduate ENT trainees.
                   </p>
                   <p>
                     Through <span className="font-semibold text-forest-900">Dream Nose — Rhinoplasty by Dr Saeed</span>,
