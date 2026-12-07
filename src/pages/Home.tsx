@@ -23,7 +23,7 @@ export function Home() {
         <div className="absolute inset-0">
           <img
             src={`${ASSET_BASE}images/hero-theatre.jpg`}
-            alt=""
+            alt="ENT surgeon working in a modern operating theatre"
             className="img-treated h-full w-full object-cover opacity-70"
           />
           <div
