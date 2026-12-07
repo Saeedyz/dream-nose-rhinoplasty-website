@@ -50,7 +50,7 @@ export function Rhinoplasty() {
       {/* ---------- Brand hero ---------- */}
       <section className="relative flex min-h-[100svh] items-end overflow-hidden bg-forest-950">
         <div className="absolute inset-0">
-          <img src="/images/dream-nose.jpg" alt="" className="img-treated h-full w-full object-cover object-[70%_center] opacity-55" />
+          <img src="/images/dream-nose.jpg" alt="Classical marble facial profile illustrating the Dream Nose rhinoplasty practice" className="img-treated h-full w-full object-cover object-[70%_center] opacity-55" />
           <div
             aria-hidden
             className="absolute inset-0"
